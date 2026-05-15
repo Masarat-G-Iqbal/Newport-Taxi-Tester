@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">csvquiz</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="driver">Private Hire Driver Conditions</string>
+    <string name="conduct">Taxi/Private Hire Driver Code of Conduct</string>
+    <string name="vehicle">Private Hire Vehicle Licence Conditions</string>
+    <string name="policy">Taxi and Private Hire Policy</string>
+</resources>

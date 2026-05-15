@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/btn_Policy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/policy"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btn_conduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/conduct"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btn_driver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/driver"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btn_vehicle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vehicle"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/buttonScores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Scores"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
